@@ -1,0 +1,10 @@
+# Example with multiple syntax errors
+
+def greet(name)
+    print("Hello " + name)
+
+for i in range(5)
+    print("Number: " i)
+
+if True
+print("This will break")
